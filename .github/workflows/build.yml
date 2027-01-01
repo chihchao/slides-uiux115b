@@ -31,7 +31,7 @@ jobs:
         run: |
           echo "marp $(marp --version)"
 
-          mkdir -p _site
+          mkdir -p _site slides
 
           THEME_ARGS=""
           for css in themes/*.css; do

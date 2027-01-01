@@ -15,9 +15,9 @@ themes/
   build.yml         ← 自動建置與部署
 ```
 
-## 主題範例
+## 現有簡報
 
-`slides/00-corporate-example/slide.md` 是保留的唯一簡報範例，使用 `theme: corporate`，包含封面、章節、標準內容、兩欄、四欄、數據卡片與結尾版面。
+`slides/00-Introduction/slide.md`：永續生活理念 UX/UI 設計實務導論，共 82 頁，使用 `theme: corp`（沿用 `corporate` 主題）。圖片集中於同目錄的 `assets/`，來源記錄於 `assets/SOURCES.md`。
 
 ## 新增一份簡報
 
@@ -46,6 +46,7 @@ transition: slide   # 投影片切換效果，僅在 HTML 輸出／預覽時有�
 | `default` | Marp 內建主題 |
 | `uncover` | Marp 內建主題 |
 | `corporate` | 本專案自訂主題（`themes/corporate.css`）|
+| `corp` | `corporate` 的簡稱（`themes/corp.css`）|
 
 ## corporate 主題的投影片類型
 
@@ -72,10 +73,10 @@ transition: slide   # 投影片切換效果，僅在 HTML 輸出／預覽時有�
 npm install -g @marp-team/marp-cli
 
 # 預覽特定簡報
-marp --theme-set themes/ --html --allow-local-files --preview slides/00-corporate-example/slide.md
+marp --theme-set themes/ --html --allow-local-files --preview slides/00-Introduction/slide.md
 
 # 轉換為 HTML
-marp --theme-set themes/ --html --allow-local-files slides/00-corporate-example/slide.md -o slide-a.html
+marp --theme-set themes/ --html --allow-local-files slides/00-Introduction/slide.md -o slide-a.html
 ```
 
 ## GitHub Pages 設定（一次性）
